@@ -1,0 +1,76 @@
+site_name: Tech-Ops Documentation
+site_description: Documentation for Tech-Ops
+site_author: Navadhan
+
+theme:
+  name: material
+  palette:
+    # Light Mode
+    - scheme: default
+      primary: white
+      accent: grey
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    # Dark Mode
+    - scheme: slate
+      primary: black
+      accent: grey
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Fira Code
+
+nav:
+  - Home: index.md
+  - Create View:
+      - View Name: features.md
+      - Designation ID: designation-id.md
+      - Select Payload Form: select-payload-form.md
+      - Defualt Search: default-search.md
+      - Max Record per Request: max-record-per-request.md
+      - Hide Load More: hide-load-more.md
+      - Get Data Response: get-data-response.md
+      - Store UpdatedAt: store-updatedat.md
+      - Store CreatedAt: store-createdat.md
+      - View Type: view-type.md
+      - Data From Different View: data-from-different-view.md
+      - Hide Filter: hide-filter.md
+      - Hide Expot Button: hide-expot-button.md
+      - Select Branch: select-branch.md
+      - Reload API Data: reload-api-data.md
+      - Commit Type: commit-type.md
+      - Pilot View: pilot-view.md
+      - Create Fields:
+        - +Rule +Group: rule-group.md
+        - Condition Field: condition-field.md
+        - Operators: operators.md
+        - condition value: condition-value.md
+        - Check Data With: check-data-with.md
+        - Field & Value: field-value.md
+        - Create Action API Mapping:
+          - Add API: add-api.md
+          - Action Name: action-name.md
+          - Action Event: action-event.md
+          - API URL: api-url.md
+          - Input Type: input-type.md
+          - Formdata Field Mapping: formdata-field-mapping.md
+          - Create Get API:
+            - Action Name: action-name-within-create-get-api.md
+            - API URL: api-url-within-create-get-api.md
+            - Output Path: output-path-within-create-get-api.md
+            - Configure Output: configure-output.md
+  - About: about.md
+  - FAQ: faq.md 
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - codehilite
+  - footnotes
+  - tables
+  - abbr
+  - attr_list
